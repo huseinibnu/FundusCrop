@@ -1,0 +1,29 @@
+# Python environment and temporary files (tied to one computer)
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.tmp
+
+# Personal PyCharm settings (hold local folder paths)
+.idea/
+
+# Output folders hold crops of patient images and file names with DICOM UIDs - never commit them.
+output/
+
+# Safety net: patient data and reports must never end up in the repository.
+# The tests create their synthetic images on the fly, so the repo needs none of these.
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.dcm
+*.json
+*.jsonl
+*.csv
+*.html
+*.xlsx
+*.zip
+.env
